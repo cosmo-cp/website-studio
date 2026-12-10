@@ -1,10 +1,8 @@
----
-sidebar_position: 4.3
----
-
 # Sign in to an MCP server
 
 In Cosmo Studio 1.1.8 or later, use OAuth to connect an MCP server that supports **HTTP (Streamable HTTP)**. You need the server's endpoint and an account with access. Complete sign-in in a browser on the same machine as the Cosmo backend.
+
+## Set up OAuth
 
 1. Open **Settings → MCP Servers** and add an **HTTP (Streamable HTTP)** server. Enter the endpoint in the server's JSON configuration, replacing the example URL with your own.
 

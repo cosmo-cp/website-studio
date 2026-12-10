@@ -1,12 +1,10 @@
----
-sidebar_position: 4.2
----
-
-# Run a background task
+# Background tasks [Experimental]
 
 Use **Tasks** to give a model or coding agent work to run in a local folder and follow its progress. Tasks are experimental and available from Cosmo Studio 1.1.7. These steps use the **Create task** dialog in 1.1.8.
 
-Before you start, connect a [model provider](./getting-started.md#add-your-first-provider) or [install and enable an agent](./features.md#agent-client-protocol-acp-). Have a local folder ready for the task.
+Before you start, connect a [model provider](./model-providers.md#add-a-provider) or [install and enable an agent](./acp-agents.md#install-an-agent). Have a local folder ready for the task.
+
+## Enable Tasks and run a task
 
 1. Open the user menu, choose **Experimental**, and enable **Tasks**.
 2. Open **Tasks** and select **New Task**.
