@@ -7,10 +7,8 @@ Cosmo Studio can launch local agents that implement the [Agent Client Protocol (
 1. Open **Settings** and choose **Agents**.
 2. Select **Registry**. Cosmo loads the public ACP registry when the dialog opens.
 3. Search by agent name, description, or registry ID. Select **Refresh** to reload the registry.
-4. Review the distribution type and version. Select **Install** for an entry marked `npx` or `uvx`.
+4. Review the agent's description and version. Select **Install** when the button is available.
 5. After installation, use **Test connection** to check whether Cosmo can initialize an ACP session.
-
-Entries marked **Manual** (such as binary distributions) cannot be installed from the registry dialog in this version. The Settings screen can edit existing agent records, but does not currently provide a custom-agent creation form. Installable registry entries are the setup path exposed in this UI.
 
 ## Configure and enable an agent
 
@@ -50,7 +48,6 @@ Leave the replacement environment field blank to keep the stored values. Cosmo s
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | Agent is missing from the selector | Confirm it is enabled in **Settings → Agents** and reload the chat if needed.                              |
 | Chat asks for a workspace path     | Choose a workspace in the composer or set a default workspace in the agent's edit dialog.                  |
-| Registry entry shows **Manual**    | That distribution type cannot be installed from this dialog in this version.                               |
 | Test connection fails              | Confirm the command is available to Cosmo, review arguments and authentication, and try a valid workspace. |
 | Agent cannot access project files  | Check the workspace path and local user permissions.                                                       |
 
