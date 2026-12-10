@@ -6,14 +6,12 @@ export function AboutSection() {
     return (
         <section className="local-section" aria-labelledby="local-title">
             <Reveal className="local-story">
-                <h2 id="local-title">
-                    Local by design.
-                    <br />
-                    Yours by default.
-                </h2>
+                <h2 id="local-title">What is Cosmo Studio?</h2>
                 <p>
-                    Cosmo is an open-source, cross-platform workspace that keeps your conversations
-                    on your device and lets you choose how you connect to AI.
+                    Cosmo Studio is an open-source AI workspace for macOS, Windows, and Linux. Chat
+                    with models from different providers or run models locally. Connect tools and
+                    use coding agents with project folders on your computer. Chat history stays on
+                    your device.
                 </p>
                 <Link to="/docs/getting-started" className="studio-text-link">
                     Set up your workspace <TextArrow />
