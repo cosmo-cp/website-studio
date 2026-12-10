@@ -1,4 +1,4 @@
-# Run a background task
+# Background tasks [Experimental]
 
 Use **Tasks** to give a model or coding agent work to run in a local folder and follow its progress. Tasks are experimental and available from Cosmo Studio 1.1.7. These steps use the **Create task** dialog in 1.1.8.
 

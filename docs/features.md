@@ -10,7 +10,7 @@ Use these guides to understand what each Cosmo Studio feature does and how to ge
 - [ACP agents](./acp-agents.md) to install and run compatible coding agents.
 - [Local workspaces](./workspaces.md) to reuse project folders across chats, agents, and tasks.
 - [File previews and Git changes](./file-previews.md) to read files and review diffs.
-- [Background tasks](./tasks.md) to run and track experimental work with a model or agent.
+- [Background tasks \[Experimental\]](./tasks.md) to run and track work with a model or agent.
 - [Skills](./skills.md) to equip personas with reusable workflows.
 - [Guardrails](./guardrails.md) to configure chat safeguards.
 

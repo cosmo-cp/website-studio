@@ -23,7 +23,7 @@ const sidebars: SidebarsConfig = {
                 'acp-agents',
                 { type: 'doc', id: 'workspaces', label: 'Local workspaces' },
                 'file-previews',
-                { type: 'doc', id: 'tasks', label: 'Background tasks' },
+                { type: 'doc', id: 'tasks', label: 'Background tasks [Experimental]' },
                 'skills',
                 'guardrails',
             ],
