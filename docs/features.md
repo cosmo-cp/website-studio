@@ -3,8 +3,7 @@
 Use these guides to understand what each Cosmo Studio feature does and how to get started.
 
 - [Model providers](./model-providers.md) to connect cloud and local models.
-- [Chat](./chat.md) to start a conversation and control streaming responses.
-- [Local chat history](./chat-history.md) to find and reopen previous conversations.
+- [Chat](./chat.md) to start a conversation, control streaming responses, and reopen chats from local history.
 - [Personas](./personas.md) to save instructions, model choices, and tool preferences.
 - [Commands](./commands.md) to reuse prompts from the chat composer.
 - [MCP servers](./mcp-servers.md) to connect external tools and data sources.

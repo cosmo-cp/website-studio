@@ -9,4 +9,10 @@ Use chat to work with a model or a [coding agent](./acp-agents.md). Responses st
 3. Select a model in the composer and send a prompt.
 4. Select **Stop** in the composer if you want to end an active response.
 
-Reopen previous conversations from [chat history](./chat-history.md).
+## Find a previous conversation
+
+Cosmo Studio stores conversations on the device where you create them. See [Privacy and data](./privacy-and-data.md) for what goes to model providers and connected tools.
+
+1. Open **Chat**.
+2. Enter a search term in **Search chats** or browse the conversation list.
+3. Select a conversation to reopen it.

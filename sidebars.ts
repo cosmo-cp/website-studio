@@ -12,7 +12,6 @@ const sidebars: SidebarsConfig = {
             items: [
                 'model-providers',
                 'chat',
-                'chat-history',
                 'personas',
                 'commands',
                 {
