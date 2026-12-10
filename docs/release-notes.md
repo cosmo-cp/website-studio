@@ -6,6 +6,27 @@ sidebar_position: 7
 
 Changes are grouped by version below. For downloads and the complete release history, see [GitHub Releases](https://github.com/cosmo-cp/cosmo-studio/releases).
 
+## Release 1.1.8
+
+- **Workspace file previews.** Open text and code files in desktop chat, browse workspace folders in full screen, and inspect Git changes. Review saved diffs for files a coding agent changed during a turn. [Preview files and review changes](./workspaces.md#preview-files-and-review-git-changes).
+- **MCP sign-in.** Sign in to HTTP MCP servers with OAuth and check connection status from Settings. [Connect an MCP server](./mcp-oauth.md).
+- **Task creation.** Choose a workspace or enter a folder path, then select a model or agent. The form keeps your entries if creation fails. [Run a background task](./tasks.md).
+- **Fixes.** Stopping a desktop chat stream now stops the backend run, pinned chats sit above date groups, and generation waits for providers to load. Coding agents can retry startup when an MCP server fails to initialize.
+- [Download 1.1.8](/download) or [read the announcement](/blog/release-1-1-8).
+
+---
+
+## Release 1.1.7
+
+- **Local workspaces.** Register folders for chats, coding agents, and tasks. Set an agent's default workspace and choose whether to allow concurrent sessions. [Add a workspace](./workspaces.md#add-a-workspace).
+- **Experimental background tasks.** Run tasks with a model or agent, track their progress, and review execution notes. Enable **Tasks** from **Experimental** in the user menu.
+- **Guardrails, skills, and personas.** Configure chat safeguards, reuse local skills, and customize personas with model, tool, and web search preferences.
+- **Experimental Amazon Bedrock support.** Connect with a Bedrock API key and an AWS region where your account has model access.
+- **Setup and navigation.** This release updates the layout, sidebar, and Settings, and improves first-time profile and provider setup.
+- [Download 1.1.7 from GitHub](https://github.com/cosmo-cp/cosmo-studio/releases/tag/v1.1.7) or [read the announcement](/blog/release-1-1-7).
+
+---
+
 ## Release 1.1.6
 
 - **More model providers**: Connect Together AI, Fireworks AI, and Baseten to use their models in Cosmo Studio.

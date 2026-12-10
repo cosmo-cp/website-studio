@@ -33,10 +33,7 @@ export function PricingSection() {
                         multiple providers, local AI, MCP tools, ACP agents, personas, commands and
                         much more
                     </p>
-                    <Link
-                        to="https://github.com/cosmo-cp/cosmo-studio/releases/tag/v1.1.6"
-                        className="studio-button studio-button--ink"
-                    >
+                    <Link to="/download" className="studio-button studio-button--ink">
                         Download Community <TextArrow />
                     </Link>
                 </div>

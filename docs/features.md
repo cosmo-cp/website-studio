@@ -10,6 +10,8 @@ Cosmo is an open-source, cross-platform AI workspace for models, agents, and con
 
 Bring models from different providers into one workspace, run compatible coding agents through the Agent Client Protocol (ACP), and connect external tools through the Model Context Protocol (MCP). Cosmo is local-first: conversations are stored on your device, while prompts for cloud models are sent to the provider you choose.
 
+Register [local workspaces](./workspaces.md) to reuse project folders in chats and coding agents. Enable experimental [background tasks](./tasks.md) to run work with a model or agent.
+
 ## Multi-provider support
 
 Connect multiple AI providers and switch between them without changing tools. Cosmo Studio supports a vast array of models:
@@ -26,6 +28,8 @@ Create and switch between specialized **Personas** to give your AI assistants un
 ## Model Context Protocol (MCP) 🧩
 
 Cosmo Studio supports the **Model Context Protocol**, allowing for deeper integration and richer context sharing between models and external data sources for more grounded responses.
+
+For HTTP servers that require OAuth, follow [Sign in to an MCP server](./mcp-oauth.md).
 
 ## Agent Client Protocol (ACP) 🤖
 
@@ -65,10 +69,8 @@ Leave the replacement environment field blank to keep the stored values. Cosmo s
 
 1. Open a chat and switch the composer runtime from **Model** to **Agent**.
 2. Choose an enabled agent from the agent selector.
-3. Enter a workspace path in the composer, or use the agent's configured default workspace.
+3. Choose a [workspace](./workspaces.md) in the composer or use the agent's configured default workspace.
 4. Enter a prompt and send it.
-
-Quotes are useful when the agent name contains spaces. The name must match an agent in Settings. Cosmo removes the directive before sending the remaining prompt to the agent. A workspace path is required unless the agent has a default workspace configured.
 
 ### Manage and troubleshoot agents
 
@@ -80,7 +82,7 @@ Quotes are useful when the agent name contains spaces. The name must match an ag
 | Problem                            | What to check                                                                                              |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | Agent is missing from the selector | Confirm it is enabled in **Settings → Agents** and reload the chat if needed.                              |
-| Chat asks for a workspace path     | Enter a path in the composer or set a default workspace in the agent's edit dialog.                        |
+| Chat asks for a workspace path     | Choose a workspace in the composer or set a default workspace in the agent's edit dialog.                  |
 | Registry entry shows **Manual**    | That distribution type cannot be installed from this dialog in this version.                               |
 | Test connection fails              | Confirm the command is available to Cosmo, review arguments and authentication, and try a valid workspace. |
 | Agent cannot access project files  | Check the workspace path and local user permissions.                                                       |
