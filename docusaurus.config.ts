@@ -70,12 +70,14 @@ const config: Config = {
     onBrokenLinks: 'throw',
 
     customFields: {
-        version: '1.1.6',
+        version: '1.1.8',
         downloadLinks: {
-            mac: 'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.6/Cosmo.Studio-darwin-arm64-1.1.6.zip',
+            mac: 'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.8/Cosmo.Studio-darwin-arm64-1.1.8.zip',
             windows:
-                'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.6/Cosmo.Studio-1.1.6.Setup.exe',
-            linux: 'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.6/cosmostudio_1.1.6_amd64.deb',
+                'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.8/Cosmo.Studio-1.1.8.Setup.exe',
+            linux: 'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.8/cosmo-desktop_1.1.8_amd64.deb',
+            linuxRpm:
+                'https://github.com/cosmo-cp/cosmo-studio/releases/download/v1.1.8/cosmo-desktop-1.1.8-1.x86_64.rpm',
         },
         socialMedia: {
             ...socialMedia,

@@ -6,7 +6,7 @@ import Link from '@docusaurus/Link';
 export default function DownloadPage() {
     const { siteConfig } = useDocusaurusContext();
     const { downloadLinks, version } = siteConfig.customFields as {
-        downloadLinks: Record<'mac' | 'windows' | 'linux', string>;
+        downloadLinks: Record<'mac' | 'windows' | 'linux' | 'linuxRpm', string>;
         version: string;
     };
 
@@ -27,6 +27,9 @@ export default function DownloadPage() {
                     </li>
                     <li>
                         <a href={downloadLinks.linux}>Linux — 64-bit Debian package</a>
+                    </li>
+                    <li>
+                        <a href={downloadLinks.linuxRpm}>Linux — 64-bit RPM package</a>
                     </li>
                 </ul>
                 <p>
