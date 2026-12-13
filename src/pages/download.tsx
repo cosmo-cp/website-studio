@@ -2,6 +2,7 @@ import React from 'react';
 import Layout from '@theme/Layout';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Link from '@docusaurus/Link';
+import { DownloadCount } from '../components/download-count';
 
 export default function DownloadPage() {
     const { siteConfig } = useDocusaurusContext();
@@ -32,6 +33,7 @@ export default function DownloadPage() {
                         <a href={downloadLinks.linuxRpm}>Linux — 64-bit RPM package</a>
                     </li>
                 </ul>
+                <DownloadCount />
                 <p>
                     For setup instructions and requirements, see the{' '}
                     <Link to="/docs/installation">installation guide</Link>. For other builds and
