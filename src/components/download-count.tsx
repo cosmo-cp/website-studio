@@ -55,5 +55,11 @@ export function DownloadCount() {
     if (!total) return null;
 
     const milestone = Math.floor(total / 100) * 100;
-    return <p className="download-note">{milestone > 0 ? `${milestone}+` : total} downloads</p>;
+    return (
+        <p className="download-note">
+            <strong className="download-count">
+                {milestone > 0 ? `${milestone}+` : total} downloads
+            </strong>
+        </p>
+    );
 }
