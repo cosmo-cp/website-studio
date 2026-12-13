@@ -40,7 +40,7 @@ Install the desktop app, open **Settings → Providers**, add a supported provid
 
 ## Which providers does Cosmo Studio support?
 
-Cosmo Studio works with providers including OpenAI, Anthropic, Google Gemini, xAI, Groq, DeepSeek, Perplexity, Ollama, and LM Studio. Available models and credentials vary by provider and app version; the [features overview](./features.md) covers the currently documented integrations. Supporting a provider does not mean every model or provider feature is available in every release.
+Cosmo Studio works with providers including OpenAI, Anthropic, Google Gemini, xAI, Groq, DeepSeek, Perplexity, Ollama, and LM Studio. Available models and credentials vary by provider and app version; the [model provider guide](./model-providers.md) explains how to connect them. Supporting a provider does not mean every model or provider feature is available in every release.
 
 ## Can I switch between multiple providers?
 
@@ -52,7 +52,7 @@ Cosmo Studio stores your chat history locally by default and does not upload it 
 
 ## What are MCP servers and ACP agents?
 
-[Model Context Protocol (MCP)](./features.md#model-context-protocol-mcp-) servers connect tools or data sources to a model, while [Agent Client Protocol (ACP)](./features.md#agent-client-protocol-acp-) agents run as local processes with a workspace for an agent session. Both can access resources beyond a plain chat, depending on their configuration. Review the permissions and source of any server or agent before enabling it, particularly for private files or credentials.
+[Model Context Protocol (MCP)](./mcp-servers.md) servers connect tools or data sources to a model, while [Agent Client Protocol (ACP)](./acp-agents.md) agents run as local processes with a workspace for an agent session. Both can access resources beyond a plain chat, depending on their configuration. Review the permissions and source of any server or agent before enabling it, particularly for private files or credentials.
 
 ## Is there a mobile app or cross-device chat sync?
 

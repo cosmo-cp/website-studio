@@ -8,7 +8,7 @@ Changes are grouped by version below. For downloads and the complete release his
 
 ## Release 1.1.8
 
-- **Workspace file previews.** Open text and code files in desktop chat, browse workspace folders in full screen, and inspect Git changes. Review saved diffs for files a coding agent changed during a turn. [Preview files and review changes](./workspaces.md#preview-files-and-review-git-changes).
+- **Workspace file previews.** Open text and code files in desktop chat, browse workspace folders in full screen, and inspect Git changes. Review saved diffs for files a coding agent changed during a turn. [Preview files and review changes](./file-previews.md).
 - **MCP sign-in.** Sign in to HTTP MCP servers with OAuth and check connection status from Settings. [Connect an MCP server](./mcp-oauth.md).
 - **Task creation.** Choose a workspace or enter a folder path, then select a model or agent. The form keeps your entries if creation fails. [Run a background task](./tasks.md).
 - **Fixes.** Stopping a desktop chat stream now stops the backend run, pinned chats sit above date groups, and generation waits for providers to load. Coding agents can retry startup when an MCP server fails to initialize.
@@ -47,7 +47,7 @@ Changes are grouped by version below. For downloads and the complete release his
 
 - **ACP Agents**: Install supported agents from the ACP registry, test agent connections, and use agents in chat with a selected workspace.
 - **Settings and Chat**: Organized agent and feature configuration under Settings and refactored chat history and state handling.
-- **Release documentation**: [ACP agent usage](./features.md#agent-client-protocol-acp-)
+- **Release documentation**: [ACP agent usage](./acp-agents.md)
 - **Release details**: [Read the announcement](/blog/release-1-1-4)
 
 ---

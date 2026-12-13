@@ -13,7 +13,7 @@ Find the information you need to set up Cosmo Studio and work with models, agent
 
 - [Download Cosmo Studio](/download) for macOS, Windows, or Linux.
 - Follow the [installation guide](./installation.md) and [connect your first provider](./getting-started.md).
-- Explore [features and agent setup](./features.md), including ACP agents and MCP tools.
+- Explore [feature guides](./features.md), including ACP agents and MCP tools.
 - [Add a local workspace](./workspaces.md), [run a background task](./tasks.md), or [sign in to an MCP server](./mcp-oauth.md).
 
 ## Find answers
