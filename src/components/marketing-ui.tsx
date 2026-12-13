@@ -3,6 +3,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Apple, ArrowDown, ArrowUpRight, Monitor, Terminal } from 'lucide-react';
 import { cn } from '../lib/utils';
+import { DownloadCount } from './download-count';
 
 type Platform = 'mac' | 'windows' | 'linux';
 
@@ -75,6 +76,7 @@ export function DownloadButton({ compact = false }: { compact?: boolean }) {
                     ))}
                 </select>
             </label>
+            <DownloadCount />
             {!compact && (
                 <p className="download-note">
                     Free to start. No credit card. <span>v{version}</span>
