@@ -5,7 +5,7 @@ type Release = {
 };
 
 const applicationPackage =
-    /^cosmo[._-]?(?:studio|desktop)[-_].*(?:\.setup\.exe|\.dmg|\.deb|\.rpm|\.appimage)$/i;
+    /^cosmo[._-]?(?:studio|desktop)[-_].*(?:\.setup\.exe|\.dmg|\.deb|\.rpm|\.appimage|\.nupkg)$/i;
 const macArchive = /^cosmo[._-]?studio-darwin-[\w.-]+\.zip$/i;
 let downloadTotal: Promise<number> | undefined;
 
