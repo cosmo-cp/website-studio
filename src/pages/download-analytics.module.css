@@ -81,3 +81,18 @@
         flex: 1;
     }
 }
+.matrix {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+.matrix td {
+    text-align: right;
+}
+.matrix tbody th {
+    text-align: left;
+}
+.matrix tbody tr:last-child,
+.matrix td:nth-child(5) {
+    font-weight: 700;
+    background: var(--ifm-color-emphasis-100);
+}

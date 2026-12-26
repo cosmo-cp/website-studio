@@ -1,41 +1,73 @@
 import { useEffect, useState } from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
-import { fetchReleases, downloads, type Release } from '../lib/releases';
+import { fetchReleases, summarize, downloads, type Release } from '../lib/releases';
 import styles from './download-analytics.module.css';
 
-function platform(name: string) {
-    if (/\.(exe|nupkg)$/i.test(name)) return 'Windows';
-    if (/\.(zip|dmg)$/i.test(name)) return 'macOS';
-    return 'Linux';
-}
-
 function Breakdown({ releases }: { releases: Release[] }) {
-    const total = downloads(releases);
-    const peak = Math.max(1, ...releases.map((r) => downloads([r])));
+    const total = summarize(releases);
+    const rows = releases.map((r) => ({ tag: r.tag_name, ...summarize([r]) }));
+    const peak = Math.max(1, ...rows.map((row) => row.packages));
+    const columns = [
+        'Windows',
+        'macOS',
+        'Linux',
+        'installers',
+        'updates',
+        'manifests',
+        'other',
+    ] as const;
+    const visible = columns.filter((key) => key !== 'other' || total.other > 0);
     return (
         <>
             <section className={styles.stats}>
                 <div>
-                    All packages<strong>{total.toLocaleString()}</strong>
-                    {releases.length} releases
+                    App downloads<strong>{total.installers.toLocaleString()}</strong>Installers &
+                    archives
                 </div>
-                {['Windows', 'macOS', 'Linux'].map((os) => {
-                    const count = releases
-                        .flatMap((r) => r.assets)
-                        .filter((a) => platform(a.name) === os)
-                        .reduce((sum, a) => sum + a.download_count, 0);
-                    return (
-                        <div key={os}>
-                            {os}
-                            <strong>{count.toLocaleString()}</strong>
-                            {((100 * count) / (total || 1)).toFixed(1)}% of downloads
-                        </div>
-                    );
-                })}
+                <div>
+                    Windows updates<strong>{total.updates.toLocaleString()}</strong>.nupkg packages
+                </div>
+                <div>
+                    Release files<strong>{total.manifests.toLocaleString()}</strong>RELEASES
+                    manifests
+                </div>
             </section>
-            <h2>Downloads by release</h2>
-            <p>Expand a release to see individual files.</p>
+            <h2>Downloads by version and OS</h2>
+            <p>
+                Windows counts setup executables, macOS counts ZIP and DMG files, and Linux counts
+                DEB, RPM and AppImage files. Their sum appears under App total.
+            </p>
+            <table className={styles.matrix}>
+                <thead>
+                    <tr>
+                        <th>Version</th>
+                        <th>Windows</th>
+                        <th>macOS</th>
+                        <th>Linux</th>
+                        <th>App total</th>
+                        <th>Updates</th>
+                        <th>RELEASES</th>
+                        {total.other > 0 && <th>Other</th>}
+                    </tr>
+                </thead>
+                <tbody>
+                    {[...rows, { tag: 'Total', ...total }].map((row) => (
+                        <tr key={row.tag}>
+                            <th scope="row">{row.tag}</th>
+                            {visible.map((key) => (
+                                <td key={key}>{row[key].toLocaleString()}</td>
+                            ))}
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+            <h2>Package downloads by release</h2>
+            <p>
+                The public counter includes app downloads and update packages (
+                {total.packages.toLocaleString()} before rounding). Expand a release to see all
+                files, including manifests.
+            </p>
             {releases.map((r) => {
                 const count = downloads([r]);
                 return (
@@ -96,8 +128,8 @@ export default function Analytics() {
                 </a>
                 <h1>Download analytics</h1>
                 <p>
-                    Lifetime GitHub package downloads, including Windows updates. Repeat downloads
-                    count separately. Update manifests are excluded.
+                    GitHub counts each file download, including repeats and automated requests.
+                    These numbers cannot identify unique users or completed installations.
                 </p>
                 <button
                     className="button button--primary"
