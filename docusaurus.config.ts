@@ -122,6 +122,7 @@ const config: Config = {
                 },
                 sitemap: {
                     ignorePatterns: [
+                        '/download-analytics',
                         '/blog/archive',
                         '/blog/authors',
                         '/blog/tags',

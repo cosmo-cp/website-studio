@@ -1,0 +1,83 @@
+.page {
+    width: min(94%, 960px);
+    margin: 3rem auto;
+    overflow-wrap: anywhere;
+}
+.page h1 {
+    margin-top: 0.6rem;
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+.stats div,
+.page details {
+    padding: 1rem;
+    border: 1px solid var(--ifm-color-emphasis-300);
+    border-radius: 12px;
+    margin-bottom: 0.5rem;
+}
+.stats div {
+    font-size: 0.9rem;
+    background: var(--ifm-background-surface-color);
+}
+.stats strong {
+    display: block;
+    font-size: 2rem;
+    color: var(--ifm-color-primary);
+}
+.page summary,
+.file {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.page summary {
+    cursor: pointer;
+}
+.page summary:before {
+    content: '▸';
+}
+.page details[open] summary:before {
+    content: '▾';
+}
+.page summary b:first-child {
+    width: 6rem;
+}
+.page summary b:last-child {
+    min-width: 4rem;
+    text-align: right;
+}
+.page summary span {
+    flex: 1;
+    background: var(--ifm-color-emphasis-200);
+    border-radius: 1rem;
+}
+.page summary i {
+    display: block;
+    height: 0.65rem;
+    background: var(--ifm-color-primary);
+    border-radius: inherit;
+}
+.file {
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--ifm-color-emphasis-200);
+    margin-top: 0.5rem;
+}
+@media (max-width: 560px) {
+    .page summary {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+    .page summary span {
+        order: 1;
+        flex-basis: 100%;
+    }
+    .page summary b:first-child {
+        width: auto;
+        flex: 1;
+    }
+}
